@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="380" viewBox="0 0 680 380">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EAF4FF"/>
+      <stop offset="65%" stop-color="#FFF8F2"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0057A8" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="680" height="380" rx="24" fill="url(#g)"/>
+  <circle cx="560" cy="110" r="92" fill="#00AEEF" opacity="0.16"/>
+  <circle cx="140" cy="300" r="118" fill="#F47B20" opacity="0.12"/>
+  <g filter="url(#shadow)">
+    <rect x="78" y="102" width="524" height="176" rx="20" fill="#FFFFFF" opacity="0.72"/>
+  </g>
+  <text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle"
+        font-family="DM Sans, Arial, sans-serif" font-size="30" font-weight="800" fill="#0057A8">
+    Hero Banner
+  </text>
+  <text x="50%" y="60%" dominant-baseline="middle" text-anchor="middle"
+        font-family="DM Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#2D2D2D" opacity="0.7">
+    Citizens &amp; Digital Services
+  </text>
+</svg>

@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&display=swap');
+
+:root {
+  --egov-orange: #f47b20;
+  --egov-blue: #0057a8;
+  --egov-cyan: #00aeef;
+  --egov-dark: #1a1a2e;
+  --egov-text: #2d2d2d;
+  --egov-muted: #666;
+  --egov-light-bg: #f7f9fc;
+  --egov-border: #e4e8ef;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+  font-family: 'DM Sans', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: var(--egov-text);
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Make Bootstrap containers slightly roomier on XL */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1180px;
+  }
+}
+
+/* Minor accessibility improvements */
+:focus-visible {
+  outline: 3px solid rgba(0, 174, 239, 0.35);
+  outline-offset: 2px;
+}

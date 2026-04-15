@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="180" viewBox="0 0 400 180">
+  <rect width="400" height="180" rx="18" fill="#EAF4FF"/>
+  <circle cx="320" cy="60" r="44" fill="#0057A8" opacity="0.10"/>
+  <circle cx="90" cy="130" r="54" fill="#F47B20" opacity="0.10"/>
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle"
+        font-family="DM Sans, Arial, sans-serif" font-size="22" font-weight="900" fill="#0057A8">
+    Cover Image
+  </text>
+</svg>
